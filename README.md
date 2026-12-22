@@ -2,7 +2,7 @@
 
 Computer Science Engineering student (**Expected 2027**, Mumbai University) focused on **AI/LLM Engineering**, **Backend Development (FastAPI)**, **Data Analysis**, and **AWS Cloud**.
 
-📄 **[View / Download Resume (PDF)](./Anurag_Tiwari_Resume.pdf)**
+📄 **[View / Download Resume (PDF)](./Anurag_resume.pdf)**
 
 ---
 
